@@ -1,0 +1,176 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Container Styles */
+.wb_container {
+  width: 100%;
+  position: relative;
+}
+
+.wb_cont_inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Common Text Styles */
+.wb-stl-heading1 {
+  font-size: 2em;
+  margin: 20px 0;
+}
+
+.wb-stl-heading3 {
+  font-size: 1.5em;
+  margin: 15px 0;
+}
+
+.wb-stl-subtitle {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.wb-stl-footer {
+  font-size: 0.9em;
+}
+
+/* Link Styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Clearfix */
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+/* Add to Machinery.css or App.css */
+.machinery, 
+.machinery-grid, 
+.machinery-hero,
+.lightbox-overlay {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.machinery-grid {
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.machinery-item {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 20px 0;
+  padding: 0 5px;
+  box-sizing: border-box;
+}
+
+/* Fix the hero banner */
+.machinery-hero {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.machinery-banner {
+  width: 100vw;
+  max-width: 100%;
+  margin-left: -50vw;
+  left: 50%;
+  position: relative;
+}
+
+/* Or better, add this container fix */
+.machinery-hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Lightbox fix */
+.lightbox-overlay {
+  left: 0;
+  right: 0;
+  padding: 0;
+}
+
+.lightbox-content {
+  width: 95%;
+  max-width: 95%;
+  padding: 0;
+  margin: 0 auto;
+}
+body, html, #root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+/* Add this to App.css */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Fix container padding on mobile */
+@media (max-width: 768px) {
+  .wb_cont_inner {
+    padding: 15px 10px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .wb_cont_inner {
+    padding: 10px 5px !important;
+  }
+}
+
+/* Ensure all images don't exceed container width */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Fix for the machinery banner specifically */
+.machinery-hero {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.machinery-banner {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}

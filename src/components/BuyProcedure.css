@@ -1,0 +1,244 @@
+.buy-procedure-page {
+  width: 100%;
+}
+
+/* Hero Section */
+.procedure-hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.procedure-hero .hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-title {
+  font-size: 2.5em;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 0;
+}
+
+/* Content Section */
+.procedure-content {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+}
+
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.procedure-text {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Procedure Sections */
+.procedure-section {
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 1.4em;
+  line-height: 1.6;
+  color: #050505;
+  margin: 0 0 15px 0;
+  text-align: center;
+  font-weight: bold;
+}
+
+.section-title strong {
+  font-weight: bold;
+}
+
+.section-content {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: #050505;
+  text-align: center;
+}
+
+.section-spacing {
+  height: 30px;
+}
+
+/* Closing Note */
+.closing-note {
+  font-size: 1.3em;
+  line-height: 1.8;
+  color: #050505;
+  text-align: center;
+  font-style: italic;
+  padding: 20px 0;
+  border-top: 1px solid #eee;
+  margin-top: 20px;
+}
+
+/* Bottom Banner */
+.procedure-bottom-banner {
+  margin: 40px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.bottom-banner-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Inquiry Section */
+.inquiry-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+}
+
+.inquiry-section h3 {
+  margin: 0;
+  font-size: 1.8em;
+}
+
+.inquiry-section a {
+  text-decoration: none;
+  padding: 10px 30px;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.inquiry-section a:hover {
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .procedure-hero {
+    height: 300px;
+  }
+  
+  .hero-title {
+    font-size: 2em;
+  }
+  
+  .procedure-content {
+    padding: 30px 15px;
+  }
+  
+  .procedure-text {
+    padding: 25px 20px;
+  }
+  
+  .section-title {
+    font-size: 1.2em;
+  }
+  
+  .section-content {
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
+  
+  .section-spacing {
+    height: 20px;
+  }
+  
+  .closing-note {
+    font-size: 1.1em;
+  }
+  
+  .bottom-banner-image {
+    height: 150px;
+  }
+  
+  .inquiry-section {
+    padding: 30px 15px;
+  }
+  
+  .inquiry-section h3 {
+    font-size: 1.5em;
+  }
+}
+
+@media (max-width: 480px) {
+  .procedure-hero {
+    height: 250px;
+  }
+  
+  .hero-title {
+    font-size: 1.8em;
+  }
+  
+  .procedure-text {
+    padding: 20px 15px;
+  }
+  
+  .section-title {
+    font-size: 1.1em;
+  }
+  
+  .section-content {
+    font-size: 1em;
+    line-height: 1.5;
+  }
+  
+  .section-spacing {
+    height: 15px;
+  }
+  
+  .closing-note {
+    font-size: 1em;
+  }
+  
+  .inquiry-section h3 {
+    font-size: 1.3em;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .procedure-hero {
+    display: none;
+  }
+  
+  .procedure-bottom-banner {
+    display: none;
+  }
+  
+  .inquiry-section {
+    display: none;
+  }
+  
+  .procedure-content {
+    padding: 0;
+    background-color: white;
+  }
+  
+  .procedure-text {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}
